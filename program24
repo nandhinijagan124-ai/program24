@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main() {
+    int totalDays, leaveDays, workedDays;
+
+    printf("Enter total number of days in the month: ");
+    scanf("%d", &totalDays);
+
+    printf("Enter number of leave/holiday days: ");
+    scanf("%d", &leaveDays);
+
+    workedDays = totalDays - leaveDays;
+
+    printf("Number of days worked in the month = %d\n", workedDays);
+
+    return 0;
+}
